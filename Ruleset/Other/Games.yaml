@@ -42,17 +42,12 @@ payload:
   - DOMAIN-SUFFIX,kirbysepicyarn.com
   - DOMAIN-SUFFIX,kirbysuperstarultra.com
   - DOMAIN-SUFFIX,kyurem.com
-  - DOMAIN-SUFFIX,legendofzelda.cn
-  - DOMAIN-SUFFIX,legendofzelda.com.cn
   - DOMAIN-SUFFIX,marioandluigidreamteam.com
   - DOMAIN-SUFFIX,mariobroswii.com
-  - DOMAIN-SUFFIX,mariokart.cn
-  - DOMAIN-SUFFIX,mariokart.com.cn
   - DOMAIN-SUFFIX,mariokart7.com
   - DOMAIN-SUFFIX,mariokart8.com
   - DOMAIN-SUFFIX,mariosupersluggers.com
   - DOMAIN-SUFFIX,miitomo.com
-  - DOMAIN-SUFFIX,miitomo.com.cn
   - DOMAIN-SUFFIX,miiverse.com
   - DOMAIN-SUFFIX,nentindo.net
   - DOMAIN-SUFFIX,newsupermariobrosu.com
@@ -85,7 +80,6 @@ payload:
   - DOMAIN-SUFFIX,nintendo3ds.com
   - DOMAIN-SUFFIX,nintendodsi.com
   - DOMAIN-SUFFIX,nintendoeurope.com
-  - DOMAIN-SUFFIX,nintendolabo.cn
   - DOMAIN-SUFFIX,nintendonetwork.net
   - DOMAIN-SUFFIX,nintendonyc.com
   - DOMAIN-SUFFIX,nintendostore.com
@@ -121,12 +115,9 @@ payload:
   - DOMAIN-SUFFIX,starfox.com
   - DOMAIN-SUFFIX,supermario.com
   - DOMAIN-SUFFIX,supermario3dworld.com
-  - DOMAIN-SUFFIX,supermariobros.com.cn
   - DOMAIN-SUFFIX,supermariogalaxy.com
   - DOMAIN-SUFFIX,supermariorun.com
   - DOMAIN-SUFFIX,superpapermario.com
-  - DOMAIN-SUFFIX,supersmashbros.cn
-  - DOMAIN-SUFFIX,supersmashbros.com.cn
   - DOMAIN-SUFFIX,thelegendarystarfy.com
   - DOMAIN-SUFFIX,thewonderful101.com
   - DOMAIN-SUFFIX,wariolandshakeit.com
@@ -140,7 +131,6 @@ payload:
   - DOMAIN-SUFFIX,wiiugamepad.com
   - DOMAIN-SUFFIX,wiivc.net
   - DOMAIN-SUFFIX,xenoblade.com
-  - DOMAIN-SUFFIX,xn--mts47c3w9b1qr.cn
   - DOMAIN-SUFFIX,xn--mts47c3w9b1qr.net
   - DOMAIN-SUFFIX,yoshisnewisland.com
 

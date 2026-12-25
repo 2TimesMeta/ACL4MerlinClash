@@ -452,3 +452,25 @@ payload:
   - DOMAIN-SUFFIX,taiwanonline.cc
   - DOMAIN-SUFFIX,websnapr.com
   - DOMAIN-SUFFIX,zensur.freerk.com
+
+# 原 ProxyGFWlist 中与国内域名重叠、需保持代理的条目
+  - DOMAIN-SUFFIX,666pool.cn
+  - DOMAIN-SUFFIX,bilibili.tv
+  - DOMAIN-SUFFIX,bloomberg.cn
+  - DOMAIN-SUFFIX,c.mi.com
+  - DOMAIN-SUFFIX,daxa.cn
+  - DOMAIN-SUFFIX,futu.cn
+  - DOMAIN-SUFFIX,futubull.cn
+  - DOMAIN-SUFFIX,lightnovel.cn
+  - DOMAIN-SUFFIX,longportapp.cn
+  - DOMAIN-SUFFIX,openapi-quote.longbridge.cn
+  - DOMAIN-SUFFIX,openapi-trade.longbridge.cn
+  - DOMAIN-SUFFIX,openapi.longbridge.cn
+  - DOMAIN-SUFFIX,schwab.com.cn
+  - DOMAIN-SUFFIX,shortconn.im.qcloud.com
+  - DOMAIN-SUFFIX,simplecd.me
+  - DOMAIN-SUFFIX,tigerbbs.cn
+  - DOMAIN-SUFFIX,uupool.cn
+  - DOMAIN-SUFFIX,xiaomi.eu
+  - DOMAIN-SUFFIX,zhijianfengyi.cn
+  - DOMAIN-SUFFIX,zmw.cn
