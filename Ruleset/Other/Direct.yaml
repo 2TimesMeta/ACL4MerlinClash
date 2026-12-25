@@ -11,3 +11,18 @@ payload:
 # steam
   - DOMAIN-SUFFIX,cm.steampowered.com
   - DOMAIN-SUFFIX,test.steampowered.com
+# 国内/常用服务补充（避免被代理规则集误伤）
+  - DOMAIN-SUFFIX,alibabacloud.com
+  - DOMAIN-SUFFIX,teamviewer.com
+  - DOMAIN-SUFFIX,oracle.com
+  - DOMAIN-SUFFIX,synology.com
+  - DOMAIN-SUFFIX,images-amazon.com
+  - DOMAIN-SUFFIX,didi.com
+  - DOMAIN-SUFFIX,didiglobal.com
+  - DOMAIN-SUFFIX,gitee.com
+  - DOMAIN-SUFFIX,yuque.com
+  - DOMAIN-SUFFIX,qwen.ai
+  - DOMAIN-SUFFIX,xiaomiflash.com
+# Steam 内容域名（中国 CDN 直连）
+  - DOMAIN-SUFFIX,steamcontent.com
+  - DOMAIN-SUFFIX,steamusercontent.com

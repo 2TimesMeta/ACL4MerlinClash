@@ -1,0 +1,15 @@
+payload:
+# AI 服务补充（OpenAI / Claude / Gemini 等已在 Ruleset/AI.yaml）
+  - DOMAIN-SUFFIX,midjourney.com
+  - DOMAIN-SUFFIX,openrouter.ai
+  - DOMAIN-SUFFIX,elevenlabs.io
+  - DOMAIN-SUFFIX,stability.ai
+  - DOMAIN-SUFFIX,together.xyz
+  - DOMAIN-SUFFIX,groq.com
+  - DOMAIN-SUFFIX,poe.com
+  - DOMAIN-SUFFIX,huggingface.co
+  - DOMAIN-SUFFIX,suno.com
+  - DOMAIN-SUFFIX,replicate.com
+  - DOMAIN-SUFFIX,runwayml.com
+  - DOMAIN-SUFFIX,deepmind.com
+  - DOMAIN-SUFFIX,deepmind.google

@@ -431,3 +431,24 @@ payload:
   - DOMAIN-SUFFIX,vox-cdn.com
   - DOMAIN-SUFFIX,zukrass.cc
   - DOMAIN-SUFFIX,breached.to
+
+# 墙外补充
+  - DOMAIN-SUFFIX,cnn.com
+  - DOMAIN-SUFFIX,snapchat.com
+  - DOMAIN-SUFFIX,bluesky.app
+
+# 原 ProxyGFWlist 中未被 Loyalsoldier 列表覆盖的条目
+  - DOMAIN-SUFFIX,antd.org
+  - DOMAIN-SUFFIX,cmoinc.org
+  - DOMAIN-SUFFIX,eastturkistan.net
+  - DOMAIN-SUFFIX,gmiddle.com
+  - DOMAIN-SUFFIX,gmiddle.net
+  - DOMAIN-SUFFIX,idlcoyote.com
+  - DOMAIN-SUFFIX,m-sport.co.uk
+  - DOMAIN-SUFFIX,monlamit.org
+  - DOMAIN-SUFFIX,oxid.it
+  - DOMAIN-SUFFIX,s4miniarchive.com
+  - DOMAIN-SUFFIX,tablesgenerator.com
+  - DOMAIN-SUFFIX,taiwanonline.cc
+  - DOMAIN-SUFFIX,websnapr.com
+  - DOMAIN-SUFFIX,zensur.freerk.com

@@ -8,7 +8,6 @@ payload:
   - DOMAIN-SUFFIX,nivod4.tv
   - DOMAIN-SUFFIX,nivodz.com
   - DOMAIN-SUFFIX,ofalibi.com
-  - DOMAIN-SUFFIX,plausible.io
   - DOMAIN-SUFFIX,fhjasokiwq.com
   - DOMAIN-SUFFIX,mudvod.tv
   - DOMAIN-SUFFIX,mudvod1.tv
@@ -21,6 +20,16 @@ payload:
   - DOMAIN-SUFFIX,newpppp.com
   - DOMAIN-SUFFIX,ceres9350.com
   - DOMAIN-SUFFIX,efhie.com
-  - DOMAIN-SUFFIX,in.appcenter.ms
-  - DOMAIN-SUFFIX,data.flurry.com
   - DOMAIN-SUFFIX,live.olelive.com
+
+# 流媒体补充
+  - DOMAIN-SUFFIX,max.com
+  - DOMAIN-SUFFIX,paramountplus.com
+  - DOMAIN-SUFFIX,peacocktv.com
+  - DOMAIN-SUFFIX,primevideo.com
+  - DOMAIN-SUFFIX,crunchyroll.com
+  - DOMAIN-SUFFIX,vimeo.com
+  - DOMAIN-SUFFIX,dailymotion.com
+  - DOMAIN-SUFFIX,discoveryplus.com
+  - DOMAIN-SUFFIX,bilibili.tv
+  - DOMAIN-SUFFIX,iq.com

@@ -1,0 +1,5 @@
+payload:
+# 即时通讯补充
+  - DOMAIN-SUFFIX,kakaotalk.com
+  - DOMAIN-SUFFIX,signal.org
+  - DOMAIN-SUFFIX,signal.me

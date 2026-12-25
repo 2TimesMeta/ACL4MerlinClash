@@ -7,10 +7,6 @@ payload:
   - DOMAIN,media-rockstargames-com.akamaized.net
   - DOMAIN,videos-rockstargames-com.akamaized.net
   - DOMAIN,rockstarsupport.goquiq.com
-  - DOMAIN,ocsp.entrust.net
-  - DOMAIN,stats.g.doubleclick.net
-  - DOMAIN,static.quiq-cdn.com
-  - DOMAIN-SUFFIX,recaptcha.net
   - DOMAIN-SUFFIX,rockstargames.com
 
 #Epic
@@ -147,3 +143,30 @@ payload:
   - DOMAIN-SUFFIX,xn--mts47c3w9b1qr.cn
   - DOMAIN-SUFFIX,xn--mts47c3w9b1qr.net
   - DOMAIN-SUFFIX,yoshisnewisland.com
+
+# Battle.net / Blizzard
+  - DOMAIN-SUFFIX,battle.net
+  - DOMAIN-SUFFIX,battlenet.com
+  - DOMAIN-SUFFIX,blizzard.com
+
+# Xbox
+  - DOMAIN-SUFFIX,xbox.com
+  - DOMAIN-SUFFIX,xboxlive.com
+  - DOMAIN-SUFFIX,xboxab.com
+  - DOMAIN-SUFFIX,xboxab.net
+  - DOMAIN-SUFFIX,xboxservice.com
+  - DOMAIN-SUFFIX,xboxservices.com
+  - DOMAIN-SUFFIX,gamepass.com
+
+# Riot
+  - DOMAIN-SUFFIX,riotgames.com
+  - DOMAIN-SUFFIX,leagueoflegends.com
+
+# Ubisoft
+  - DOMAIN-SUFFIX,ubisoft.com
+  - DOMAIN-SUFFIX,ubi.com
+
+# GOG / Minecraft
+  - DOMAIN-SUFFIX,gog.com
+  - DOMAIN-SUFFIX,minecraft.net
+  - DOMAIN-SUFFIX,mojang.com
